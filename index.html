@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Senior Data Architect — Portfolio</title>
+  <meta name="description" content="Executive analytics leadership for enterprise value. Data architecture, analytics engineering, and business impact." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>📊</text></svg>">
+  <style>
+    :root{
+      --bg:#0b1220; --bg2:#0a0f1a; --panel:#0f172a; --border:rgba(148,163,184,.18);
+      --text:#e2e8f0; --muted:#94a3b8; --accent:#60a5fa; --accent2:#22d3ee; --ok:#10b981;
+      --radius:18px; --shadow:0 12px 30px rgba(0,0,0,.35); --maxw:1120px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(1200px 600px at 10% -10%, rgba(34,211,238,.12), transparent 40%),
+                        radial-gradient(1000px 500px at 90% -20%, rgba(96,165,250,.10), transparent 40%),
+                        linear-gradient(180deg,var(--bg),var(--bg2));
+         color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial}
+    a{color:var(--accent2);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:var(--maxw);margin-inline:auto;padding:24px}
+    header{position:sticky;top:0;z-index:50;background:rgba(5,8,15,.6);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:700}
+    .badge{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--accent2),var(--accent));display:grid;place-items:center;box-shadow:var(--shadow)}
+    .badge span{font-weight:800;color:#001018}
+    nav ul{display:flex;gap:14px;list-style:none;margin:0;padding:0}
+    nav a{display:inline-block;padding:10px 12px;border-radius:12px;color:var(--text)}
+    nav a:hover{background:rgba(148,163,184,.12)}
+    .menu-btn{display:none}
+
+    .hero{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center;padding-block:44px}
+    .card{background:linear-gradient(180deg, rgba(148,163,184,.08), rgba(148,163,184,.04));border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow)}
+    .intro{padding:34px}
+    h1{font-size:40px;line-height:1.1;margin:0 0 14px}
+    .lead{color:var(--muted);font-size:18px;margin:0 0 18px}
+    .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+    .metric{padding:14px;border:1px dashed var(--border);border-radius:14px;background:rgba(2,6,23,.5);text-align:center}
+    .metric strong{font-size:22px;display:block}
+    .stack{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+    .chip{font-size:13px;padding:7px 10px;border:1px solid var(--border);border-radius:999px;background:rgba(96,165,250,.12);color:#dbeafe}
+    .cta{display:flex;gap:12px;margin-top:10px}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 16px;border-radius:14px;border:1px solid var(--border);background:linear-gradient(180deg,rgba(148,163,184,.12),rgba(148,163,184,.06));color:var(--text)}
+    .btn.primary{background:linear-gradient(135deg,var(--accent2),var(--accent));border:none;color:#001018}
+
+    section{padding-block:34px}
+    .section-title{font-size:24px;margin:0 0 14px}
+    .grid{display:grid;gap:16px}
+    .cards{grid-template-columns:repeat(12,1fr)}
+    .cards .card{grid-column:span 6;padding:20px}
+    .cards .card h3{margin:0 0 10px}
+    .cards .meta{color:var(--muted);font-size:14px}
+
+    .panel{padding:20px}
+
+    form{display:grid;gap:10px}
+    input,textarea{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--border);background:rgba(2,6,23,.6);color:var(--text)}
+    textarea{min-height:120px}
+
+    footer{padding:30px 0;color:var(--muted);border-top:1px solid var(--border)}
+
+    @media (max-width: 920px){
+      .hero{grid-template-columns:1fr}
+      nav ul{display:none}
+      .menu-btn{display:inline-flex;padding:10px 12px;border-radius:12px;border:1px solid var(--border);background:rgba(148,163,184,.08);color:var(--text)}
+      .mobile-open nav ul{display:flex;flex-direction:column;position:absolute;left:16px;right:16px;top:64px;background:rgba(2,6,23,.95);border:1px solid var(--border);border-radius:14px;padding:10px}
+      .metrics{grid-template-columns:1fr 1fr 1fr}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home"><div class="badge"><span>DA</span></div><span>Data Architect</span></a>
+      <button id="menuBtn" class="menu-btn" aria-label="Open menu">Menu</button>
+      <nav>
+        <ul>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#frameworks">Frameworks</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home" class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="card intro">
+        <h1>Senior Data Architect.</h1>
+        <p class="lead">Executive analytics leadership for enterprise value.</p>
+        <div class="metrics">
+          <div class="metric"><strong>$2B+</strong><span>Revenue Visibility</span></div>
+          <div class="metric"><strong>30+</strong><span>Global Metrics</span></div>
+          <div class="metric"><strong>95%</strong><span>Backlog Accuracy</span></div>
+        </div>
+        <div class="stack">
+          <span class="chip">SQL / dbt</span>
+          <span class="chip">Python / pandas</span>
+          <span class="chip">Redshift</span>
+          <span class="chip">Tableau</span>
+          <span class="chip">ServiceNow</span>
+          <span class="chip">Oracle EBS</span>
+        </div>
+        <div class="cta">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn" href="#contact">Contact</a>
+        </div>
+      </div>
+      <aside class="panel card">
+        <h3 style="margin:0 0 8px">Data Value Creation</h3>
+        <p class="muted">Translating insights into action and measurable revenue impact across the analytic lifecycle.</p>
+        <ul>
+          <li>Install Base Analytics</li>
+          <li>Revenue Attribution</li>
+          <li>SLA Tracking</li>
+          <li>Contract Intelligence</li>
+          <li>Backlog Pipeline</li>
+        </ul>
+      </aside>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2 class="section-title">Projects & Case Studies</h2>
+      <div class="grid cards">
+        <article class="card">
+          <h3>Install Base Analytics</h3>
+          <p class="meta">Devices → Systems → Contracts → Revenue</p>
+          <p>Connected lifecycle model to surface attach rates, entitlement gaps, and upsell opportunities.</p>
+        </article>
+        <article class="card">
+          <h3>Revenue Attribution</h3>
+          <p class="meta">Order‑triggered vs Contract‑triggered</p>
+          <p>Attribution logic across AR and RMCS; reconciles GL to upstream documents.</p>
+        </article>
+        <article class="card">
+          <h3>SLA Tracking</h3>
+          <p class="meta">ServiceNow → OKS entitlements</p>
+          <p>Repair incident validation and SLA breach detection with executive reporting.</p>
+        </article>
+        <article class="card">
+          <h3>Contract Intelligence</h3>
+          <p class="meta">Renewals • Terms • Coverage</p>
+          <p>Identify renewals, coverage mismatches, and pricing opportunities at scale.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <h2 class="section-title">Hybrid Leadership Snapshot</h2>
+      <div class="grid cards">
+        <div class="card">
+          <h3>Strategic Architect</h3>
+          <p class="meta">Enterprise‑scale analytics, data products, global metrics</p>
+          <ul>
+            <li>Order‑to‑revenue, product lifecycle, business process innovation</li>
+            <li>Teams blending engineers, analysts, business partners</li>
+            <li>Authority in connecting strategy to actionable data architecture</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Operating Model</h3>
+          <p class="meta">Analytics engineering + governance</p>
+          <ul>
+            <li>Source‑to‑insight pipelines with data quality guardrails</li>
+            <li>Reusable metrics and semantic layers</li>
+            <li>Executive dashboards for decisions & accountability</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FRAMEWORKS & INSIGHTS -->
+    <section id="frameworks">
+      <h2 class="section-title">Frameworks & Insights</h2>
+      <div class="grid cards">
+        <article class="card">
+          <h3>Driving Data Value</h3>
+          <p class="meta">The Analytics Value Creation Journey</p>
+          <p>From use‑case framing → data architecture → adoption metrics and ROI.</p>
+        </article>
+        <article class="card">
+          <h3>Modern Analytics Operating Model</h3>
+          <p class="meta">Orchestrating Scale</p>
+          <p>Product‑thinking, platform patterns, and federated governance.</p>
+        </article>
+        <article class="card">
+          <h3>Product Lifecycle Intelligence</h3>
+          <p class="meta">Value Chain Coverage</p>
+          <p>Designing signals across quote→order→contract→revenue.</p>
+        </article>
+        <article class="card">
+          <h3>Blueprint for E2E Analytics Flow</h3>
+          <p class="meta">Best Practices</p>
+          <p>Source mapping, lineage, and trusted metrics for executives.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2 class="section-title">Contact</h2>
+      <div class="card panel">
+        <p class="meta">Business inquiries only</p>
+        <form onsubmit="alert('This is a static demo form. Replace with your own form backend.');return false;">
+          <label>
+            Name
+            <input placeholder="Your name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" placeholder="your@email.com" required />
+          </label>
+          <label>
+            Message
+            <textarea placeholder="Tell us about your project..." required></textarea>
+          </label>
+          <button class="btn primary" type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <span id="y"></span> Senior Data Architect — Built as a static HTML clone from a Framer prototype</div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+    const menuBtn = document.getElementById('menuBtn');
+    menuBtn?.addEventListener('click', () => document.body.classList.toggle('mobile-open'));
+  </script>
+</body>
+</html>
